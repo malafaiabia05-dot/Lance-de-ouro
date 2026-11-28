@@ -652,3 +652,26 @@ input:focus {
   border-color: var(--cor-destaque) !important;
   background-color: rgba(212, 175, 55, 0.08);
 }
+
+.layout form {
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-recuperar {
+  padding: 30px 25px 10px;
+}
+
+.link-voltar {
+  display: inline-block;
+  color: var(--texto-mutado);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  transition: color 0.2s ease;
+}
+
+.link-voltar:hover {
+  color: var(--cor-destaque);
+}
