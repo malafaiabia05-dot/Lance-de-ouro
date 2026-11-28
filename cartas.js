@@ -83,14 +83,14 @@ const BANCO_BIOGRAFIAS = {
 
         const linkEl = document.getElementById('wikiLink');
         if (linkEl) {
-            // CORRIGIDO: faltava "pt." e "/wiki/"
+           
             linkEl.href = 'https://pt.wikipedia.org/wiki/' + encodeURIComponent(wiki.replace(/ /g, '_'));
         }
 
         overlay.hidden = false;
         document.body.style.overflow = 'hidden';
 
-        // Busca instantânea do texto no banco interno estável
+       
         if (BANCO_BIOGRAFIAS[wiki]) {
             textoEl.textContent = BANCO_BIOGRAFIAS[wiki];
         } else {
